@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DISCOUNT | CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="Page">
+        <div class="container">
+            <h1>DISCOUNT CALCULATOR</h1>
+            <div class="Discount-cover">
+                <label for="Amount">Amount (₦):</label>
+                <input type="number" placeholder="Enter Amount in (₦)" id="enterAmount">
+                <label for="discount">Discount (%):</label>
+                <input type="number" placeholder="Enter Discount Amount in %" id="enterDiscount">
+                <button onclick="calculateDiscount ()">CALCULATE DISCOUNT</button>
+                <div class="Output">
+                <h2 id="originalPrice"></h2>
+                <h2 id="discountAmount"></h2>
+                </div>
+            </div>
+    </section>
+</body>
+<script src="script.js"></script>
+</html>
